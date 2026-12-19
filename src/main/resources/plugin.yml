@@ -1,0 +1,9 @@
+name: StringPlugin
+version: 1.0.0
+main: me.string.StringPlugin
+api-version: '1.21'
+description: /string fills every empty inventory slot with string
+commands:
+  string:
+    description: Fill every empty slot in your inventory with string
+    usage: /string
